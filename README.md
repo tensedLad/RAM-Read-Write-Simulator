@@ -56,6 +56,7 @@ This is a software simulation of RAM's logical read/write behaviour. Data is hel
 ## Author
 
 - Name: Shahid Afridi
+- University Roll No.: 27600125012
 - Department: Computer Science & Engineering
 - Institute: Budge Budge Institute of Technology (BBIT)
 - Subject: Computer Organization
